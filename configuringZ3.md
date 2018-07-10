@@ -1,4 +1,4 @@
-#Configuring Z3
+# Configuring Z3
 
 A couple of functions within Mint involve the use of constraint solvers. For this work we use the Z3 constraint solver. Since most constraint solvers use native libraries, it can be a bit messy to set up.
 
